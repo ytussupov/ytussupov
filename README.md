@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="blob:https://claude.ai/df46aaa0-b8c8-459b-bd7e-43a04f0cabb1" alt="hi! i am Yersain, ai engineer and founder of MigraHelp" width="100%">
+  <img src="https://raw.githubusercontent.com/ytussupov/ytussupov/main/banner.png" alt="hi! i am Yersain, ai engineer and founder of MigraHelp" width="100%">
 </p>
 
 ### about
@@ -12,7 +12,10 @@ ai engineer from almaty, kazakhstan. founder & ceo of [migrahelp](https://www.mi
 ### projects
 
 - **[migrahelp](https://github.com/ytussupov/migrahelp)**: ai assistant for visas and registration, document ocr with deadline reminders, contract analysis, and a dashboard for companies. next.js site in 6 languages, native swiftui app, supabase backend.
+- **[crewmater](https://github.com/ytussupov/crewmater)**: an ai employee for small businesses. answers customers on the website, telegram, whatsapp, discord and teams, takes orders, writes documents and makes short videos. [live](https://crewmater.vercel.app)
+- **[shadowcut](https://github.com/ytussupov/shadowcut)**: an ai teammate for faceless videos, from script and storyboard to the final render. grew into crewmater.
 - **[review booster](https://github.com/ytussupov/reviewbooster-bs)**: an llm scores product reviews for usefulness and detail, then rewards good ones with bonus coupons.
+- **[phystech website](https://github.com/ytussupov/phystech-website)**: landing page for a science and it school in almaty.
 
 ### research & awards
 
@@ -29,6 +32,6 @@ ai engineer from almaty, kazakhstan. founder & ceo of [migrahelp](https://www.mi
 </p>
 
 - **languages**: TypeScript • Swift • SQL
-- **ai**: LLM assistants • Groq / OpenAI / xAI APIs • Document OCR • Function calling • LSTM
+- **ai**: LLM assistants • AI agents • Anthropic / Groq / OpenAI / xAI APIs • Document OCR • Function calling • LSTM
 - **frontend & mobile**: Next.js • React • Tailwind CSS • SwiftUI
-- **backend**: Supabase • PostgreSQL • Edge Functions (Deno) • Vercel
+- **backend**: Supabase • PostgreSQL • Edge Functions (Deno) • Vercel • FFmpeg
