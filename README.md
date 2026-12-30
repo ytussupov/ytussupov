@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ytussupov/ytussupov/main/banner.png" alt="hi! i am Yersain, ai engineer and founder of MigraHelp" width="100%">
+  <img src="blob:https://claude.ai/df46aaa0-b8c8-459b-bd7e-43a04f0cabb1" alt="hi! i am Yersain, ai engineer and founder of MigraHelp" width="100%">
 </p>
 
 ### about
